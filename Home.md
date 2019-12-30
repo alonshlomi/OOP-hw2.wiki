@@ -2,8 +2,18 @@
 
 Ex2 is made out 5 classes: 
 
-* **Node** implements _node_data_.  
-* **Edge** implements _edge_data_. 
-* **DGraph** implements _graph_.
-* **Graph_Algo** implements _graph_algorithms_.
+* **Node** implements _node_data_ interface.  
+* **Edge** implements _edge_data_ interface. 
+* **DGraph** implements _graph_ interface.
+* **Graph_Algo** implements _graph_algorithms_ interface.
 * **Graph_GUI**.
+
+Utils:
+
+* **Point3d**.
+* **Range**.
+* **StdDraw**.
+
+Example:
+
+![image](https://github.com/alonshlomi/OOP-hw2/blob/master/images/graph.png)
