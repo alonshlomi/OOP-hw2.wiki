@@ -1,6 +1,6 @@
 # Node Class
 
-Node class implements **node_data** interface.
+Node class implements **node_data** and **Serializable** interface.
 
 Object variables:
 * _**int key**_ which represents the Node's key.
