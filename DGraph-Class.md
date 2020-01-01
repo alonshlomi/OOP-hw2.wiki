@@ -1,5 +1,6 @@
 # DGraph Class
 
+Package: **dataStructure**.  
 DGraph class implements **graph** and **Serializable** interfaces. 
 
 Object variables:
