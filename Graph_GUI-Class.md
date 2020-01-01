@@ -18,10 +18,20 @@ Object variables:
 * _**public Graph_GUI()**_: default constructor, draw an empty graph.
 * _**public Graph_GUI(graph g)**_: initialize graph and draw it.
 * _**private void initGUI()**_: initialize the GUI window.
-* _** **_:
-* _** **_:
-* _** **_:
-* _** **_:
-* _** **_:
-* _** **_:
-* _** **_:
+* _**public void addEdgeGUI()**_: initialize the addEdge window.
+* _**public void removeEdgeGUI()**_: initialize the removeEdge window.
+* _**public void removeNodeGUI()**_: initialize the removeNode window.
+* _**private void isConnectedGUI()**_: initialize the isConnected window.
+* _**private void shortestPathGUI()**_: initialize the shortestPath window.
+* _**private void tspGUI()**_: initialize the TSP window.
+* _**public void writeFileDialog()**_: initialize the save file dialog.
+* _**public void readFileDialog()**_: initialize the load file dialog.
+* _**public void paint(Graphics g)**_: painting the graph.
+* _**public void setRandLocations(int height, int width)**_: set random location to the graph nodes in given limits.
+* _**public void mousePressed(MouseEvent e)**_: add nodes when clicking on the screen.
+
+**Example:**
+```java
+DGraph g = new DGraph(5);
+Graph_GUI gui = new Graph_GUI(g); //Draw the graph
+```
