@@ -1,5 +1,6 @@
 # Edge Class
 
+Package: **dataStructure**.  
 Edge class implements **edge_data** and **Serializable** interface.
 
 Object variables:
