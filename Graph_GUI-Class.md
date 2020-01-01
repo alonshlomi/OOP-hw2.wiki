@@ -1,6 +1,6 @@
 # Graph_GUI Class
 
-Package: **gui**.
+Package: **gui**. 
 Graph_GUI class extends **JFrame** class and implements **MouseListener** interface. 
 This class represents a graph as a User Interface, and allows run algorithms on it.
 The operations can be made on graph:
