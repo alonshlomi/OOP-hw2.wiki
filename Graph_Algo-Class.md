@@ -1,5 +1,6 @@
 # Graph_Algo Class
 
+Package: **algorithms**.  
 Graph_Algo class implements **graph_algorithms** interface.
 This class represents the "regular" Graph Theory algorithms including:
 
