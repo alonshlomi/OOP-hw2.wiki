@@ -24,5 +24,7 @@ Object variables:
 ##### Example:
 
 ```java
-Edge e = new Edge(0,1,22.5);
+Node n1 = new Node(0);
+Node n2 = new Node(1);
+Edge e = new Edge(n1,n2,22.5);
 ```
