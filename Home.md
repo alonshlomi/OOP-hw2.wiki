@@ -15,6 +15,20 @@ Utils:
 * **StdDraw**.
 * **Node_Comparator**.
 
-Example:
+**Example of use**:
 
-![image](https://github.com/alonshlomi/OOP-hw2/blob/master/images/graph.png)
+_The main window_:
+![main](https://github.com/alonshlomi/OOP-hw2/blob/master/images/graph.png)
+
+_The file menu_:
+![file-menu](https://github.com/alonshlomi/OOP-hw2/blob/master/images/file.png)
+
+_The graph menu_:
+![graph-menu](https://github.com/alonshlomi/OOP-hw2/blob/master/images/g_menu.png)
+
+_The algorithms menu_:
+![algo-menu](https://github.com/alonshlomi/OOP-hw2/blob/master/images/algo.png)
+
+_Adding node when clicking on the screen_:
+
+![add-node](https://github.com/alonshlomi/OOP-hw2/blob/master/images/node.png)
