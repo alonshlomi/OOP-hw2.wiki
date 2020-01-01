@@ -29,3 +29,9 @@ Object variables:
 * _**public void setInfo(String s)**_: set the info.
 * _**public int getTag()**_: returns the tag.
 * _**public void setTag(int t)**_: set the tag.
+
+**Example:**
+```java
+Node n = new Node(5);
+Node copy = new Node(n);
+```
