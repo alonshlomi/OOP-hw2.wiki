@@ -1,5 +1,6 @@
 # Node Class
 
+Package: dataStructure.  
 Node class implements **node_data** and **Serializable** interface.
 
 Object variables:
